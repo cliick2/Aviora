@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviora | Custom Software, Web and Mobile App Development</title>
+<meta name="description" content="Aviora builds web apps, mobile apps, integrations and business automation. Request a free consultation.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#334155;line-height:1.65;background:#fff}
+h1,h2,h3,h4{color:#0f172a;line-height:1.18;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,5.5vw,3.7rem);margin:12px 0 18px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#4f46e5,#0891b2);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:12px}
+h3{font-size:1.12rem;margin-bottom:6px}
+a{color:#4338ca}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}.narrow{max-width:780px}
+section{padding:76px 0}.alt{background:#f5f7fd}
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e8ebf3;z-index:5}
+.bar{display:flex;justify-content:space-between;align-items:center;min-height:68px;flex-wrap:wrap}
+.logo{display:inline-flex;gap:10px;align-items:center;font-weight:800;font-size:1.3rem;color:#0f172a;text-decoration:none}
+nav{display:flex;gap:26px;align-items:center}nav a{text-decoration:none;color:#334155;font-weight:500}nav a[aria-current]{color:#4338ca}
+.menu{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer}
+.btn{display:inline-block;background:#4338ca;color:#fff!important;border:2px solid #4338ca;border-radius:10px;padding:12px 22px;font:600 1rem/1.3 inherit;font-family:inherit;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
+.btn:hover{filter:brightness(1.12)}.btn.small{padding:7px 15px;font-size:.92rem}
+.btn.ghost{background:transparent;color:#4338ca!important}.btn.light{background:#fff;border-color:#fff;color:#312e81!important}
+.hero{background:radial-gradient(circle at 85% 10%,#cffafe,transparent 45%),radial-gradient(circle at 0 0,#e0e7ff,transparent 50%)}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}.two>*{min-width:0}
+.center{text-align:center}.lead{font-size:1.18rem;margin-bottom:18px}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:#4338ca}
+.ticks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:.95rem}.ticks.col{flex-direction:column}
+.ticks li::before{content:"\2713  ";color:#0891b2;font-weight:800}
+.mock{background:#0f172a;color:#e2e8f0;border-radius:20px;padding:22px;box-shadow:0 30px 60px -20px rgba(49,46,129,.45)}
+.dots i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#475569;margin-right:6px}
+.tag{font-size:.8rem;color:#94a3b8;margin:12px 0}
+.row{display:flex;justify-content:space-between;background:#1e293b;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.pill{font-size:.78rem;border-radius:20px;padding:2px 10px;background:#334155}.pill.done{background:#065f46}.pill.now{background:#4338ca}
+.meter{height:8px;background:#334155;border-radius:8px}.meter s{display:block;width:62%;height:100%;border-radius:8px;background:linear-gradient(90deg,#6366f1,#22d3ee)}
+.head{text-align:center;max-width:640px;margin:0 auto 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #e5e9f2;border-radius:16px;padding:26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px -18px rgba(30,41,59,.3)}
+.ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#eef2ff;color:#4338ca;font-size:1.3rem;font-weight:700;margin-bottom:14px}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.steps li{counter-increment:s;border-top:3px solid #4f46e5;padding-top:16px}.steps li::before{content:"0" counter(s);font-weight:800;color:#0891b2}
+details{border:1px solid #e5e9f2;border-radius:12px;padding:16px 18px;margin-bottom:12px}summary{cursor:pointer;font-weight:600;color:#0f172a}details p{margin-top:10px}
+.cta{background:linear-gradient(135deg,#1e1b4b,#3730a3);color:#e0e7ff}.cta h2{color:#fff}.cta p{margin-bottom:14px}
+form{background:#fff;color:#334155;border-radius:18px;padding:26px}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:14px}
+input,textarea{display:block;width:100%;margin-top:5px;padding:11px;border:1px solid #cbd5e1;border-radius:9px;font:inherit}
+.check{display:flex;gap:9px;align-items:flex-start;font-weight:400}.check input{width:auto;margin-top:6px}
+.note{font-size:.84rem;color:#64748b}
+.legal h1{font-size:2.4rem}.legal h2{font-size:1.25rem;margin-top:32px}.legal p,.legal ul{margin-bottom:12px}.legal ul{padding-left:22px}
+footer{background:#0b1022;color:#a5b0c8;padding:56px 0 28px;font-size:.92rem;overflow-wrap:anywhere}
+footer .logo,footer h4{color:#fff}footer h4{margin-bottom:10px}
+footer a:not(.logo),.link{display:block;color:#c7d2fe;text-decoration:none;background:none;border:0;font:inherit;padding:0;cursor:pointer}
+.cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.4fr;gap:28px}
+.disc{border-top:1px solid #25304d;margin-top:34px;padding-top:20px;font-size:.84rem}.copy{margin-top:12px;font-size:.84rem}
+#consent{position:fixed;left:16px;right:16px;bottom:16px;max-width:620px;margin:auto;background:#fff;border:1px solid #cbd5e1;border-radius:14px;padding:16px 18px;box-shadow:0 18px 40px rgba(15,23,42,.25);z-index:10;font-size:.92rem}
+#consent[hidden]{display:none}
+@media(max-width:860px){.two,.grid,.cols,.steps{grid-template-columns:1fr}section{padding:54px 0}
+.menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:16px}nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+body{background:#070a18;color:#aab4d0}
+h1,h2,h3,h4,summary,details summary{color:#f5f7ff}
+a{color:#8be9ff}
+header{background:rgba(7,10,24,.78);border-color:#1c2340}
+.logo,.menu{color:#fff}nav a{color:#c3cbe6}nav a[aria-current],nav a:hover{color:#67e8f9}
+.hero{position:relative;overflow:hidden;padding:110px 0;background:radial-gradient(circle at 80% 15%,rgba(34,211,238,.22),transparent 40%),radial-gradient(circle at 10% 0,rgba(99,102,241,.35),transparent 48%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(148,163,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,255,.08) 1px,transparent 1px);background-size:46px 46px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent);pointer-events:none}
+.hero>.wrap{position:relative}
+h1 em{background-image:linear-gradient(90deg,#a5b4fc,#22d3ee)}
+.kicker{color:#67e8f9}
+.alt,.show{background:#0b1024}
+.card,details,.panel{background:linear-gradient(160deg,#121936,#0c1128);border:1px solid #232c52}
+.card:hover{border-color:#6366f1;box-shadow:0 22px 44px -18px rgba(99,102,241,.55)}
+.ico{background:linear-gradient(135deg,#4f46e5,#0891b2);color:#fff}
+.btn{background:linear-gradient(90deg,#4f46e5,#0e7490);border-color:transparent}
+.btn.ghost{background:transparent;border-color:#4b568c;color:#e0e7ff!important}
+.btn.light{background:#fff}
+.mock{border:1px solid #2b3563;box-shadow:0 40px 80px -24px rgba(79,70,229,.6);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.cta{background:linear-gradient(135deg,#1e1b4b,#164e63)}
+form{color:#334155}form a{color:#4338ca}.pair{grid-template-columns:1fr 1fr}@media(max-width:860px){.pair{grid-template-columns:1fr}}
+#consent{color:#334155}#consent a{color:#4338ca}
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{background:transparent;color:#c3cbe6;border:1px solid #323c6b;border-radius:30px;padding:9px 20px;font:inherit;cursor:pointer}
+.tabs button.on{background:#4f46e5;color:#fff;border-color:#4f46e5}
+.panel{max-width:640px;margin:0 auto 22px;border-radius:18px;padding:30px}.panel[hidden]{display:none}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.mock{animation:none}.js .reveal{opacity:1;transform:none}}
+</style>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgdmlld0JveD0iMCAwIDMyIDMyIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzRmNDZlNSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA2YjZkNCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgcng9IjkiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNOCAyMyAxNiA4bDggMTVNMTIgMThoOCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+" type="image/svg+xml">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#g)"/><path d="M8 23 16 8l8 15M12 18h8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aviora</span></a>
+<button class="menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav><a href="index.html" aria-current=page>Home</a><a href="software.html">Software</a><a href="index.html#process">Process</a><a href="index.html#about">About</a><a class="btn small" href="index.html#contact">Get a quote</a></nav>
+</div></header>
+<main>
+
+<section class="hero"><div class="wrap two">
+<div>
+<p class="kicker">Aviora &middot; Software studio</p>
+<h1>Software that makes your <em>work lighter</em></h1>
+<p class="lead">We design and build web apps, mobile apps and business automation around the way your team actually works.</p>
+<p><a class="btn" href="#contact">Request a free consultation</a> <a class="btn ghost" href="software.html">See what we build</a></p>
+<ul class="ticks"><li>Written quote before work starts</li><li>Regular progress demos</li><li>Support after launch</li></ul>
+</div>
+<div class="mock" aria-hidden="true">
+<div class="dots"><i></i><i></i><i></i></div>
+<p class="tag">Illustration of a project board</p>
+<div class="row"><b>Discovery</b><span class="pill done">Done</span></div>
+<div class="row"><b>Design</b><span class="pill done">Done</span></div>
+<div class="row"><b>Build</b><span class="pill now">In progress</span></div>
+<div class="row"><b>Launch</b><span class="pill">Next</span></div>
+<div class="meter"><s></s></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="head"><p class="kicker">Services</p><h2>What we can do for you</h2><p>One team from the first idea to the working product.</p></div><div class="grid"><article class="card"><span class="ico">&#9672;</span><h3>Web applications</h3><p>Portals, dashboards and internal tools that work in any modern browser.</p></article><article class="card"><span class="ico">&#9635;</span><h3>Mobile apps</h3><p>Android and iOS apps designed around the tasks your users do every day.</p></article><article class="card"><span class="ico">&#9729;</span><h3>Cloud setup</h3><p>Hosting, backups and deployment planned to suit your size and budget.</p></article><article class="card"><span class="ico">&#8644;</span><h3>Integrations</h3><p>Connect payments, CRM, accounting and other tools so data is typed once.</p></article><article class="card"><span class="ico">&#9881;</span><h3>Automation</h3><p>Replace repeated spreadsheet and email work with dependable workflows.</p></article><article class="card"><span class="ico">&#10010;</span><h3>Support and care</h3><p>Bug fixes, updates and improvements after your software goes live.</p></article></div></div></section>
+
+<section class="show"><div class="wrap"><div class="head"><p class="kicker">Software</p><h2>One idea, many solutions</h2><p>Tap a tab to see an example of what we can build.</p></div>
+<div class="tabs" role="group" aria-label="Software examples"><button class="on" aria-pressed="true" data-tab="0">Customers</button><button aria-pressed="false" data-tab="1">Orders</button><button aria-pressed="false" data-tab="2">Bookings</button></div>
+<div class="panel"><h3>Customer management</h3><p>Keep leads, follow-ups and history together.</p><ul class="ticks col"><li>Lead pipeline</li><li>Follow-up reminders</li><li>Customer timeline</li></ul></div>
+<div class="panel" hidden><h3>Inventory and orders</h3><p>See stock and order status at a glance.</p><ul class="ticks col"><li>Stock levels</li><li>Purchase records</li><li>Order tracking</li></ul></div>
+<div class="panel" hidden><h3>Booking and scheduling</h3><p>Manage appointments and staff calendars.</p><ul class="ticks col"><li>Shared calendar</li><li>Confirmations</li><li>Staff assignment</li></ul></div>
+<p class="center"><a class="btn" href="software.html">All software solutions</a></p></div></section>
+
+<section class="alt"><div class="wrap"><div class="head"><p class="kicker">Why it matters</p><h2>Good software solves a real problem</h2></div>
+<div class="grid"><article class="card"><span class="ico">1</span><h3>Less repeated work</h3><p>Information entered once can flow to every place that needs it.</p></article><article class="card"><span class="ico">2</span><h3>Clearer decisions</h3><p>A single view of orders, tasks and customers helps you see what needs attention.</p></article><article class="card"><span class="ico">3</span><h3>Room to grow</h3><p>A well-structured system is easier to extend when your business changes.</p></article></div></div></section>
+
+<section class="alt"><div class="wrap"><div class="head"><p class="kicker">In detail</p><h2>What each service includes</h2><p>Choose one service or combine several in a single project.</p></div><div class="grid"><article class="card"><h3>Web application development</h3><p>Browser-based systems for your team or customers.</p><ul class="ticks col"><li>User login and roles</li><li>Admin dashboard</li><li>Search, filters and reports</li><li>Responsive screens</li></ul></article><article class="card"><h3>Mobile app development</h3><p>Apps for customers, field staff or internal teams.</p><ul class="ticks col"><li>Android and iOS planning</li><li>Simple user journeys</li><li>Notifications</li><li>App store submission help</li></ul></article><article class="card"><h3>UI and UX design</h3><p>Screens that people understand without a manual.</p><ul class="ticks col"><li>User flow mapping</li><li>Wireframes</li><li>Clickable prototype</li><li>Consistent visual style</li></ul></article><article class="card"><h3>Integration and APIs</h3><p>Make the tools you already use talk to each other.</p><ul class="ticks col"><li>Payment gateways</li><li>CRM and accounting tools</li><li>Email and messaging services</li><li>Data import and export</li></ul></article><article class="card"><h3>Business automation</h3><p>Cut down copy-paste work and missed follow-ups.</p><ul class="ticks col"><li>Approval workflows</li><li>Scheduled reminders</li><li>Automatic documents</li><li>Activity history</li></ul></article><article class="card"><h3>Maintenance and support</h3><p>Keep your software healthy after launch.</p><ul class="ticks col"><li>Bug fixing</li><li>Updates and backups</li><li>Performance checks</li><li>Small feature changes</li></ul></article></div></div></section>
+
+<section><div class="wrap"><div class="head"><p class="kicker">Industries</p><h2>Who can benefit</h2><p>Examples of how software can help different kinds of businesses.</p></div><div class="grid"><article class="card"><h3>Retail and wholesale</h3><p>Stock, billing, purchase records and order status in one system.</p></article><article class="card"><h3>Education and coaching</h3><p>Admissions enquiries, batch schedules, attendance and fee records.</p></article><article class="card"><h3>Clinics and wellness</h3><p>Appointment booking, reminders and visit scheduling, with careful access control.</p></article><article class="card"><h3>Real estate</h3><p>Property listings, lead tracking and site-visit follow-ups.</p></article><article class="card"><h3>Logistics and field work</h3><p>Job assignment, status updates and proof of completion.</p></article><article class="card"><h3>Professional services</h3><p>Client records, task tracking, documents and invoicing.</p></article></div></div></section>
+
+<section class="alt"><div class="wrap"><div class="head"><p class="kicker">Before and after</p><h2>From scattered work to one clear system</h2><p></p></div><div class="grid pair"><article class="card"><h3>Common problems today</h3><ul class="ticks col"><li>Data spread across notebooks, chats and spreadsheets</li><li>The same details typed again and again</li><li>Follow-ups that get forgotten</li><li>Reports that take hours to prepare</li></ul></article><article class="card"><h3>What good software aims for</h3><ul class="ticks col"><li>One shared, organised record</li><li>Details entered once and reused</li><li>Automatic reminders</li><li>Reports available when you need them</li></ul></article></div></div></section>
+
+<section><div class="wrap"><div class="head"><p class="kicker">Deliverables</p><h2>What you receive</h2><p>The exact list is written into your proposal.</p></div><div class="grid"><article class="card"><h3>Clear proposal</h3><p>Scope, timeline, price and payment stages in writing.</p></article><article class="card"><h3>Designs you can review</h3><p>Screens to check and comment on before development.</p></article><article class="card"><h3>Working software</h3><p>Delivered in stages, tested, then deployed.</p></article><article class="card"><h3>Handover notes</h3><p>How to use it, who has access and how to get help.</p></article><article class="card"><h3>Training session</h3><p>A walkthrough for the people who will use it daily.</p></article><article class="card"><h3>Support terms</h3><p>What is covered after launch, for how long and at what fee.</p></article></div></div></section>
+
+<section class="alt"><div class="wrap"><div class="head"><p class="kicker">Data and security</p><h2>Your information deserves care</h2><p>No system is completely secure, but good habits reduce risk.</p></div><div class="grid"><article class="card"><h3>Limited access</h3><p>People get only the access their role needs.</p></article><article class="card"><h3>Protected connections</h3><p>HTTPS for data moving between users and the system.</p></article><article class="card"><h3>Backups and recovery</h3><p>A backup and restore plan agreed for each project.</p></article></div></div></section>
+
+<section id="process"><div class="wrap"><div class="head"><p class="kicker">Process</p><h2>Four simple steps</h2></div>
+<ol class="steps"><li><h3>Understand</h3><p>We learn your goals, users and current problems.</p></li><li><h3>Plan and design</h3><p>You see screens, scope, timeline and cost before we build.</p></li><li><h3>Build and test</h3><p>We deliver in small stages so you can give feedback early.</p></li><li><h3>Launch and support</h3><p>We help you go live, train your team and fix issues.</p></li></ol></div></section>
+
+<section id="about" class="alt"><div class="wrap two">
+<div><p class="kicker">About Aviora</p><h2>Plain language. Honest scope.</h2><p>Aviora is a software studio run by [YOUR LEGAL BUSINESS NAME], based in [YOUR CITY]. We help small and growing businesses turn manual processes into simple digital tools.</p></div>
+<div><h3>Our commitments</h3><ul class="ticks col"><li>We explain choices without jargon</li><li>We tell you when a ready-made tool is the better option</li><li>We agree ownership of code and data in writing</li><li>We ask only for the information we need</li></ul></div>
+</div></section>
+
+<section><div class="wrap narrow"><div class="head"><p class="kicker">FAQ</p><h2>Common questions</h2></div>
+<details><summary>How much does a project cost?</summary><p>It depends on the features and complexity. The first consultation is free, and you receive a written quote with fees, taxes and payment stages before any paid work begins.</p></details>
+<details><summary>How long does it take?</summary><p>Timelines are estimated after we understand your requirements, and are written into the proposal.</p></details>
+<details><summary>Who owns the software?</summary><p>Ownership and licences are set out in your project agreement before work starts.</p></details>
+<details><summary>What should I share for a quote?</summary><p>Describe your business, the problem, who will use the software and any deadline or budget range. Rough notes are enough to start.</p></details>
+<details><summary>Can you improve software I already have?</summary><p>We first review what exists, then tell you whether fixing, extending or replacing it makes more sense.</p></details>
+<details><summary>Do I need technical knowledge?</summary><p>No. Explain the work in your own words and we will turn it into a plan.</p></details>
+<details><summary>Can changes be made during the project?</summary><p>Yes. We discuss the effect on cost and timeline and record the change in writing before doing it.</p></details>
+<details><summary>How is payment handled?</summary><p>Payment stages and methods are stated in your written proposal. This website does not collect payments.</p></details>
+<details><summary>Do you support the software after launch?</summary><p>Yes. Support terms and any fees are agreed in writing.</p></details>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap two">
+<div><h2>Tell us what you want to build</h2><p>Share a few lines about your idea. Please do not send passwords, ID numbers or payment details.</p><p>Email: [YOUR EMAIL]<br>Phone: [YOUR PHONE]</p></div>
+<form id="contact-form" data-email="[YOUR EMAIL]">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>What do you need?<textarea name="message" rows="4" required></textarea></label>
+<label class="check"><input type="checkbox" required> <span>I agree to the <a href="privacy.html">Privacy Policy</a>.</span></label>
+<button class="btn" type="submit">Send enquiry</button>
+<p class="note">This opens your email app with the message filled in. Press send there to reach us.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#g)"/><path d="M8 23 16 8l8 15M12 18h8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aviora</span></a><p>Custom software for growing businesses.</p></div>
+<div><h4>Company</h4><a href="index.html#about">About</a><a href="software.html">Software</a><a href="index.html#contact">Contact</a></div>
+<div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="disclaimer.html">Disclaimer</a><button class="link" id="cookie-settings">Cookie settings</button></div>
+<div><h4>Contact</h4><p>[YOUR EMAIL]<br>[YOUR PHONE]<br>[YOUR BUSINESS ADDRESS]</p></div>
+</div>
+<p class="disc"><strong>Disclaimer:</strong> Information on this website is for general information only and is not a binding offer. Features, timelines and prices depend on each project and are confirmed only in a written agreement. We do not guarantee any particular business result. Aviora is not affiliated with or endorsed by Google. Product and company names mentioned belong to their respective owners.</p>
+<p class="copy">&copy; 2026 [YOUR LEGAL BUSINESS NAME]. All rights reserved.</p>
+</div></footer>
+<div id="consent" hidden role="dialog" aria-label="Cookie choice">
+<p>We would like to use cookies to measure visits and ad performance. See our <a href="privacy.html">Privacy Policy</a>.</p>
+<div><button class="btn small ghost" data-consent="no">Reject</button><button class="btn small ghost" data-consent="yes">Accept</button></div>
+</div>
+<script>
+// Add your IDs here. While empty, no Google tag loads and no cookie banner shows on first visit.
+var GOOGLE_ADS_ID = "";   // example format: "AW-123456789"
+var ANALYTICS_ID = "";    // example format: "G-XXXXXXXXXX"
+var CONVERSION_LABEL = ""; // full value, "AW-123456789/AbCdEf"
+
+function store(v){try{if(v===undefined)return localStorage.getItem("aviora-consent");localStorage.setItem("aviora-consent",v)}catch(e){return null}}
+function gtag(){window.dataLayer.push(arguments)}
+window.dataLayer = window.dataLayer || [];
+var loaded = false;
+function loadTags(){
+  var id = GOOGLE_ADS_ID || ANALYTICS_ID;
+  if(!id || loaded) return;
+  loaded = true;
+  gtag("consent","default",{ad_storage:"granted",ad_user_data:"granted",ad_personalization:"granted",analytics_storage:"granted"});
+  var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s);
+  gtag("js",new Date());
+  if(GOOGLE_ADS_ID) gtag("config",GOOGLE_ADS_ID);
+  if(ANALYTICS_ID) gtag("config",ANALYTICS_ID);
+}
+var box=document.getElementById("consent");
+if(store()==="yes") loadTags(); else if(!store() && (GOOGLE_ADS_ID||ANALYTICS_ID)) box.hidden=false;
+box.addEventListener("click",function(e){
+  var c=e.target.getAttribute("data-consent"); if(!c) return;
+  store(c); box.hidden=true;
+  if(c==="yes") loadTags(); else if(loaded) location.reload();
+});
+document.getElementById("cookie-settings").addEventListener("click",function(){box.hidden=false});
+
+var menu=document.querySelector(".menu"), nav=document.querySelector("nav");
+menu.addEventListener("click",function(){menu.setAttribute("aria-expanded",nav.classList.toggle("open"))});
+nav.addEventListener("click",function(e){if(e.target.tagName==="A")nav.classList.remove("open")});
+
+var form=document.getElementById("contact-form");
+if(form) form.addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=new FormData(form);
+  // Counts a click on "Send enquiry", not a confirmed email.
+  if(loaded && CONVERSION_LABEL) gtag("event","conversion",{send_to:CONVERSION_LABEL});
+  location.href="mailto:"+form.dataset.email+"?subject="+encodeURIComponent("Enquiry from "+f.get("name"))+"&body="+encodeURIComponent(f.get("message")+"\n\nName: "+f.get("name")+"\nEmail: "+f.get("email"));
+});
+
+document.querySelectorAll("[data-tab]").forEach(function(b){b.addEventListener("click",function(){
+  var panels=document.querySelectorAll(".panel");
+  document.querySelectorAll("[data-tab]").forEach(function(x,i){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on);panels[i].hidden=!on});
+})});
+if("IntersectionObserver" in window){
+  document.documentElement.classList.add("js");
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})});
+  document.querySelectorAll("section:not(.hero) .wrap").forEach(function(el){el.classList.add("reveal");io.observe(el)});
+}
+</script>
+</body>
+</html>
